@@ -1,0 +1,225 @@
+#include <stdio.h>
+#include <math.h>
+#include "platform.h"
+#include "xil_printf.h"
+#include "xil_io.h"
+#include "xparameters.h"
+#include "sleep.h"
+#include "xtime_l.h"
+
+// Definir PI si no existe
+#ifndef M_PI
+#define M_PI 3.14159265358979323846
+#endif
+
+// =========================================================
+// DEFINICIONES DE HARDWARE
+// =========================================================
+#define DAC_BASE_ADDR   XPAR_AXI_DAC_CONTROLLER_0_S00_AXI_BASEADDR
+#define DAC_REG_CTRL    0x00
+#define DAC_REG_DATA    0x04
+#define DAC_REG_ADDR    0x08
+
+#define ADC_BASE_ADDR   XPAR_AXI_ADC_CONTROLLER_0_S00_AXI_BASEADDR
+#define ADC_REG_CTRL    0x00
+#define ADC_REG_RAW     0x08
+
+#define DSP_BASE_ADDR   XPAR_AXI_DSP_FILTERS_0_S00_AXI_BASEADDR
+#define DSP_REG_MAV     0x00
+#define DSP_REG_FIR     0x04
+#define DSP_REG_FREQ    0x08
+
+// --- PARÁMETROS DE CAPTURA ---
+#define MUESTRAS 500
+u32 buffer_raw[MUESTRAS];
+u32 buffer_mav[MUESTRAS];
+u32 buffer_fir[MUESTRAS];
+
+// =========================================================
+// FUNCIONES AUXILIARES (DAC)
+// =========================================================
+
+void generar_diente_sierra(int amp, int freq_mult) {
+    freq_mult = 10 * freq_mult;
+    xil_printf("Generando Sierra (Amp:%d, Freq:x%d)...\r\n", amp, freq_mult);
+    Xil_Out32(DAC_BASE_ADDR + DAC_REG_CTRL, 1);
+    for(int i = 0; i < 16384; i++) {
+        int val = ((i * freq_mult) % 4096) * amp / 4095;
+        Xil_Out32(DAC_BASE_ADDR + DAC_REG_DATA, val);
+        Xil_Out32(DAC_BASE_ADDR + DAC_REG_ADDR, i);
+    }
+    Xil_Out32(DAC_BASE_ADDR + DAC_REG_CTRL, 0);
+}
+
+void generar_onda_cuadrada(int amp, int freq_mult) {
+    freq_mult = 40 * freq_mult;
+    xil_printf("Generando Cuadrada (Amp:%d, Freq:x%d)...\r\n", amp, freq_mult);
+    Xil_Out32(DAC_BASE_ADDR + DAC_REG_CTRL, 1);
+    int per = 16384 / freq_mult;
+    if (per < 2) per = 2;
+    for(int i = 0; i < 16384; i++) {
+        int val = ((i % per) < (per / 2)) ? amp : 0;
+        Xil_Out32(DAC_BASE_ADDR + DAC_REG_DATA, val);
+        Xil_Out32(DAC_BASE_ADDR + DAC_REG_ADDR, i);
+    }
+    Xil_Out32(DAC_BASE_ADDR + DAC_REG_CTRL, 0);
+}
+
+void generar_senoidal(int amp, int freq_mult) {
+    freq_mult = freq_mult * 20;
+    xil_printf("Generando Senoide (Amp:%d, Freq:x%d)...\r\n", amp, freq_mult);
+    Xil_Out32(DAC_BASE_ADDR + DAC_REG_CTRL, 1);
+    double angulo;
+    int offset = 2048;
+    int amplitud_real = (amp > 2047) ? 2047 : amp;
+
+    for(int i = 0; i < 16384; i++) {
+        angulo = (2.0 * M_PI * (double)i * (double)freq_mult) / 16384.0;
+        int val = offset + (int)(amplitud_real * sin(angulo));
+        if(val < 0) val = 0;
+        if(val > 4095) val = 4095;
+        Xil_Out32(DAC_BASE_ADDR + DAC_REG_DATA, val);
+        Xil_Out32(DAC_BASE_ADDR + DAC_REG_ADDR, i);
+    }
+    Xil_Out32(DAC_BASE_ADDR + DAC_REG_CTRL, 0);
+}
+
+void generar_triangular(int amp, int freq_mult) {
+    freq_mult = 80 * freq_mult;
+    xil_printf("Generando Triangular (Amp:%d, Freq:x%d)...\r\n", amp, freq_mult);
+    Xil_Out32(DAC_BASE_ADDR + DAC_REG_CTRL, 1);
+    for(int i = 0; i < 16384; i++) {
+        int fase = (i * freq_mult) % 16384;
+        int val = 0;
+        if (fase < 8192) {
+            val = (fase * amp) / 8191;
+        } else {
+            val = ((16384 - fase) * amp) / 8191;
+        }
+        if (val > amp) val = amp;
+        Xil_Out32(DAC_BASE_ADDR + DAC_REG_DATA, val);
+        Xil_Out32(DAC_BASE_ADDR + DAC_REG_ADDR, i);
+    }
+    Xil_Out32(DAC_BASE_ADDR + DAC_REG_CTRL, 0);
+}
+
+// =========================================================
+// PROGRAMA PRINCIPAL
+// =========================================================
+int main()
+{
+    init_platform();
+
+    int forma = 0, amp = 0, freq = 1;
+    u32 periodo_raw;
+    u32 cmd_start, cmd_stop;
+
+    // Variables Timer y Cálculo
+    XTime tStart, tEnd;
+    double tiempo_total_seg;
+    double fs_real_hz;
+    double freq_onda_hz;
+
+    // Reset inicial
+    Xil_Out32(DAC_BASE_ADDR + DAC_REG_CTRL, 0);
+    Xil_Out32(ADC_BASE_ADDR + ADC_REG_CTRL, 0);
+
+    xil_printf("\r\n=== ANALIZADOR DE ESPECTRO Y FILTRO FIR ===\r\n");
+
+    // 1. Configuración de Usuario (Menú limpio y directo)
+    xil_printf("1. Forma (1=Sierra, 2=Cuadrada, 3=Senoide, 4=Triangular): ");
+    scanf("%d", &forma); xil_printf("%d\r\n", forma);
+
+    xil_printf("2. Amplitud (1-4095): "); scanf("%d", &amp); xil_printf("%d\r\n", amp);
+    if(amp > 4095) amp = 4095;
+
+    xil_printf("3. Freq Multiplicador (x1, x2...): "); scanf("%d", &freq); xil_printf("%d\r\n", freq);
+    if(freq < 1) freq = 1;
+
+    // 2. Cargar DAC
+    if (forma == 2) generar_onda_cuadrada(amp, freq);
+    else if (forma == 3) generar_senoidal(amp, freq);
+    else if (forma == 4) generar_triangular(amp, freq);
+    else generar_diente_sierra(amp, freq);
+
+    // 3. Arrancar DAC
+    Xil_Out32(DAC_BASE_ADDR + DAC_REG_CTRL, 2);
+    usleep(10);
+    Xil_Out32(DAC_BASE_ADDR + DAC_REG_CTRL, 0);
+
+    xil_printf("\r\n--- Iniciando Captura y Analisis ---\r\n");
+
+    while(1) {
+            // =========================================================
+            // FASE 1: CAPTURA
+            // =========================================================
+            // Activamos el bit 0 (START) y forzamos el bit 1 a '1' (OFFSET FIR)
+            cmd_start = 1 | (1 << 1); // Valor 3
+            cmd_stop  = 0 | (1 << 1); // Valor 2
+
+            XTime_GetTime(&tStart); // INICIO CRONOMETRO
+
+            for(int i=0; i<MUESTRAS; i++) {
+                // Pulso de Start con la configuración fija
+                Xil_Out32(ADC_BASE_ADDR + ADC_REG_CTRL, cmd_start);
+                Xil_Out32(ADC_BASE_ADDR + ADC_REG_CTRL, cmd_stop);
+
+                // Espera de estabilización (garantiza ~25kHz estables)
+                usleep(40);
+
+                // Lectura de los registros físicos AXI
+                buffer_raw[i] = Xil_In32(ADC_BASE_ADDR + ADC_REG_RAW) & 0xFFF;
+                buffer_mav[i] = Xil_In32(DSP_BASE_ADDR + DSP_REG_MAV) & 0xFFF;
+                buffer_fir[i] = Xil_In32(DSP_BASE_ADDR + DSP_REG_FIR) & 0xFFF;
+            }
+
+            XTime_GetTime(&tEnd); // FIN CRONOMETRO
+
+            // =========================================================
+            // FASE 2: CÁLCULOS
+            // =========================================================
+            tiempo_total_seg = (double)(tEnd - tStart) / (double)COUNTS_PER_SECOND;
+            fs_real_hz = (double)MUESTRAS / tiempo_total_seg;
+            periodo_raw = Xil_In32(DSP_BASE_ADDR + DSP_REG_FREQ);
+
+            if (periodo_raw > 0) {
+                // Hercios reales usando el hardware de alta precisión a 100MHz
+                freq_onda_hz = fs_real_hz / (double)periodo_raw;
+            } else {
+                freq_onda_hz = 0.0;
+            }
+
+            // =========================================================
+            // FASE 3: VOLCADO DE DATOS (Tabla para Serial Plotter)
+            // =========================================================
+            xil_printf("\r\nRAW\tREF\tFIR\r\n");
+
+            for(int i=0; i<MUESTRAS; i++) {
+                xil_printf("%d\t%d\t%d\r\n", (int)buffer_raw[i], (int)buffer_mav[i], (int)buffer_fir[i]);
+            }
+            xil_printf("--- FIN DATOS ---\r\n");
+
+            // =========================================================
+            // FASE 4: REPORTE DE RESULTADOS
+            // =========================================================
+            xil_printf("\r\n=========================================\r\n");
+            xil_printf("         RESULTADOS DEL ANALISIS         \r\n");
+            xil_printf("=========================================\r\n");
+
+            printf(">> Fs (Sampling Rate):    %d Hz\r\n", (int)fs_real_hz);
+
+            if (periodo_raw > 0) {
+                printf(">> Muestras por Periodo:  %d\r\n", (int)periodo_raw);
+                printf(">> FRECUENCIA SEÑAL:      %d Hz\r\n", (int)freq_onda_hz);
+            } else {
+                printf(">> FRECUENCIA SEÑAL:      Buscando señal...\r\n");
+            }
+            xil_printf("=========================================\r\n");
+
+            // Pausa visual para poder leer el reporte en consola
+            sleep(2);
+    }
+
+    cleanup_platform();
+    return 0;
+}

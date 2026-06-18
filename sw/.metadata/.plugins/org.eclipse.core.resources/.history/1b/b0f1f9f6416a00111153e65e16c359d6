@@ -1,0 +1,205 @@
+#include <stdio.h>
+#include <math.h>
+#include "platform.h"
+#include "xil_printf.h"
+#include "xil_io.h"
+#include "xparameters.h"
+#include "sleep.h"
+#include "xtime_l.h"
+
+#ifndef M_PI
+#define M_PI 3.14159265358979323846
+#endif
+
+// =========================================================
+// MAPA DE MEMORIA CORREGIDO AL HARDWARE REAL
+// =========================================================
+// Asegúrate de que estos nombres coinciden con tu xparameters.h
+#define DAC_BASE_ADDR   XPAR_AXI_DAC_CONTROLLER_0_S00_AXI_BASEADDR
+#define DAC_REG_CTRL    0x00
+#define DAC_REG_DATA    0x04
+#define DAC_REG_ADDR    0x08
+
+#define ADC_BASE_ADDR   XPAR_AXI_ADC_CONTROLLER_0_S00_AXI_BASEADDR
+#define REG_CTRL        0x00
+#define REG_PACKED      0x04
+#define REG_FREQ        0x08
+#define REG_FIR         0x0C
+
+// Máscaras para desempaquetar el registro 0x04
+#define MASK_MAV        0x00000FFF
+#define MASK_RAW        0x0FFF0000
+#define MASK_READY      0x80000000
+
+#define MUESTRAS 500
+u32 buffer_raw[MUESTRAS];
+u32 buffer_mav[MUESTRAS];
+u32 buffer_fir[MUESTRAS];
+
+// =========================================================
+// FUNCIONES DE GENERACIÓN (Mantenidas intactas)
+// =========================================================
+void generar_diente_sierra(int amp, int freq_mult) {
+    freq_mult = 10 * freq_mult;
+    Xil_Out32(DAC_BASE_ADDR + DAC_REG_CTRL, 1);
+    for(int i = 0; i < 16384; i++) {
+        int val = ((i * freq_mult) % 4096) * amp / 4095;
+        Xil_Out32(DAC_BASE_ADDR + DAC_REG_DATA, val);
+        Xil_Out32(DAC_BASE_ADDR + DAC_REG_ADDR, i);
+    }
+    Xil_Out32(DAC_BASE_ADDR + DAC_REG_CTRL, 0);
+}
+
+void generar_onda_cuadrada(int amp, int freq_mult) {
+    freq_mult = 40 * freq_mult;
+    Xil_Out32(DAC_BASE_ADDR + DAC_REG_CTRL, 1);
+    int per = 16384 / freq_mult;
+    if (per < 2) per = 2;
+    for(int i = 0; i < 16384; i++) {
+        int val = ((i % per) < (per / 2)) ? amp : 0;
+        Xil_Out32(DAC_BASE_ADDR + DAC_REG_DATA, val);
+        Xil_Out32(DAC_BASE_ADDR + DAC_REG_ADDR, i);
+    }
+    Xil_Out32(DAC_BASE_ADDR + DAC_REG_CTRL, 0);
+}
+
+void generar_senoidal(int amp, int freq_mult) {
+    freq_mult = freq_mult * 20;
+    Xil_Out32(DAC_BASE_ADDR + DAC_REG_CTRL, 1);
+    int offset = 2048;
+    int amplitud_real = (amp > 2047) ? 2047 : amp;
+    for(int i = 0; i < 16384; i++) {
+        double angulo = (2.0 * M_PI * (double)i * (double)freq_mult) / 16384.0;
+        int val = offset + (int)(amplitud_real * sin(angulo));
+        if(val < 0) val = 0;
+        if(val > 4095) val = 4095;
+        Xil_Out32(DAC_BASE_ADDR + DAC_REG_DATA, val);
+        Xil_Out32(DAC_BASE_ADDR + DAC_REG_ADDR, i);
+    }
+    Xil_Out32(DAC_BASE_ADDR + DAC_REG_CTRL, 0);
+}
+
+void generar_triangular(int amp, int freq_mult) {
+    freq_mult = 80 * freq_mult;
+    Xil_Out32(DAC_BASE_ADDR + DAC_REG_CTRL, 1);
+    for(int i = 0; i < 16384; i++) {
+        int fase = (i * freq_mult) % 16384;
+        int val = 0;
+        if (fase < 8192) val = (fase * amp) / 8191;
+        else val = ((16384 - fase) * amp) / 8191;
+        if (val > amp) val = amp;
+        Xil_Out32(DAC_BASE_ADDR + DAC_REG_DATA, val);
+        Xil_Out32(DAC_BASE_ADDR + DAC_REG_ADDR, i);
+    }
+    Xil_Out32(DAC_BASE_ADDR + DAC_REG_CTRL, 0);
+}
+
+// =========================================================
+// PROGRAMA PRINCIPAL
+// =========================================================
+int main()
+{
+    init_platform();
+
+    int forma = 0, amp = 0, freq = 1;
+    u32 data_pack, fir_val, is_ready, periodo_raw;
+
+    XTime tStart, tEnd;
+    double tiempo_total_seg;
+    double fs_real_hz;
+    double freq_onda_hz;
+
+    // Reset inicial
+    Xil_Out32(DAC_BASE_ADDR + DAC_REG_CTRL, 0);
+    Xil_Out32(ADC_BASE_ADDR + REG_CTRL, 0);
+
+    xil_printf("\r\n=== ANALIZADOR DE ESPECTRO Y FILTRO FIR ===\r\n");
+
+    xil_printf("1. Forma (1=Sierra, 2=Cuadrada, 3=Senoide, 4=Triangular): ");
+    scanf("%d", &forma); xil_printf("%d\r\n", forma);
+
+    xil_printf("2. Amplitud (1-4095): "); scanf("%d", &amp); xil_printf("%d\r\n", amp);
+    if(amp > 4095) amp = 4095;
+
+    xil_printf("3. Freq Multiplicador (x1, x2...): "); scanf("%d", &freq); xil_printf("%d\r\n", freq);
+    if(freq < 1) freq = 1;
+
+    // Cargar DAC
+    if (forma == 2) generar_onda_cuadrada(amp, freq);
+    else if (forma == 3) generar_senoidal(amp, freq);
+    else if (forma == 4) generar_triangular(amp, freq);
+    else generar_diente_sierra(amp, freq);
+
+    // Arrancar DAC
+    Xil_Out32(DAC_BASE_ADDR + DAC_REG_CTRL, 2);
+    usleep(10);
+    Xil_Out32(DAC_BASE_ADDR + DAC_REG_CTRL, 0);
+
+    xil_printf("\r\n--- Iniciando Captura a Alta Velocidad ---\r\n");
+
+    while(1) {
+            XTime_GetTime(&tStart);
+
+            for(int i=0; i<MUESTRAS; i++) {
+                // Disparo (START=1, FIR_OFFSET=1 -> Valor 3)
+                Xil_Out32(ADC_BASE_ADDR + REG_CTRL, 3);
+                // Bajamos START a 0, mantenemos FIR_OFFSET a 1 -> Valor 2
+                Xil_Out32(ADC_BASE_ADDR + REG_CTRL, 2);
+
+                // Polling Síncrono: Esperamos a que el hardware acabe (Latencia ~0)
+                do {
+                    data_pack = Xil_In32(ADC_BASE_ADDR + REG_PACKED);
+                    is_ready  = (data_pack & MASK_READY);
+                } while(is_ready == 0);
+
+                // Leemos el FIR (Dirección física correcta)
+                fir_val = Xil_In32(ADC_BASE_ADDR + REG_FIR);
+
+                // Desempaquetamos usando las máscaras
+                buffer_raw[i] = (data_pack & MASK_RAW) >> 16;
+                buffer_mav[i] = (data_pack & MASK_MAV);
+                buffer_fir[i] = (fir_val & 0xFFF);
+            }
+
+            XTime_GetTime(&tEnd);
+
+            // Cálculos
+            tiempo_total_seg = (double)(tEnd - tStart) / (double)COUNTS_PER_SECOND;
+            fs_real_hz = (double)MUESTRAS / tiempo_total_seg;
+
+            // Lectura de frecuencia (Dirección física correcta)
+            periodo_raw = Xil_In32(ADC_BASE_ADDR + REG_FREQ);
+
+            if (periodo_raw > 0) {
+                // Matemática correcta usando el reloj de sistema de 100 MHz
+                freq_onda_hz = 100000000.0 / (double)periodo_raw;
+            } else {
+                freq_onda_hz = 0.0;
+            }
+
+            // Volcado
+            xil_printf("\r\nRAW\tREF\tFIR\r\n");
+            for(int i=0; i<MUESTRAS; i++) {
+                xil_printf("%d\t%d\t%d\r\n", (int)buffer_raw[i], (int)buffer_mav[i], (int)buffer_fir[i]);
+            }
+            xil_printf("--- FIN DATOS ---\r\n");
+
+            xil_printf("\r\n=========================================\r\n");
+            xil_printf("         RESULTADOS DEL ANALISIS         \r\n");
+            xil_printf("=========================================\r\n");
+            printf(">> Fs (Sampling Rate):    %d Hz\r\n", (int)fs_real_hz);
+
+            if (periodo_raw > 0) {
+                printf(">> Ticks por Periodo:     %d\r\n", (int)periodo_raw);
+                printf(">> FRECUENCIA SEÑAL:      %d Hz\r\n", (int)freq_onda_hz);
+            } else {
+                printf(">> FRECUENCIA SEÑAL:      Buscando señal...\r\n");
+            }
+            xil_printf("=========================================\r\n");
+
+            sleep(2);
+    }
+
+    cleanup_platform();
+    return 0;
+}

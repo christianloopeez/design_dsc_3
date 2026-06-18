@@ -1,0 +1,10 @@
+# compile vhdl design source files
+vhdl xil_defaultlib  \
+"../../../../project_1.srcs/sources_1/new/AddrCtrl.vhd" \
+"../../../../project_1.srcs/sources_1/new/DAC_Controller.vhd" \
+"../../../../project_1.srcs/sources_1/new/RAM_DualPort.vhd" \
+"../../../../project_1.srcs/sources_1/new/TOP_DAC_System.vhd" \
+"../../../../project_1.srcs/sim_1/new/tb_System.vhd" \
+
+# Do not sort compile order
+nosort

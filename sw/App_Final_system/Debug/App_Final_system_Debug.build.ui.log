@@ -1,0 +1,10 @@
+2026-06-17T17:56:49.248724800255-17:56:49 **** Build of configuration Debug for project App_Final_system ****
+000-make all 
+000-Generating bif file for the system project
+000-generate_system_bif.bat 37454 D:/design_dsc_3/sw/Plataforma_Zybo/export/Plataforma_Zybo/Plataforma_Zybo.xpfm standalone_domain D:/design_dsc_3/sw/App_Final_system/Debug/system.bif
+000-sdcard_gen --xpfm D:/design_dsc_3/sw/Plataforma_Zybo/export/Plataforma_Zybo/Plataforma_Zybo.xpfm --sys_config Plataforma_Zybo --bif D:/design_dsc_3/sw/App_Final_system/Debug/system.bif --bitstream D:/design_dsc_3/sw/App_Final/_ide/bitstream/design_1_wrapper.bit --elf D:/design_dsc_3/sw/App_Final/Debug/App_Final.elf,ps7_cortexa9_0
+000-creating BOOT.BIN using D:/design_dsc_3/sw/App_Final/_ide/bitstream/design_1_wrapper.bit
+000-Running D:/Vitis/2019.2/bin/bootgen  -image D:/design_dsc_3/sw/App_Final_system/Debug/sd_card_temp/boot.bif -w -o i BOOT.BIN
+00255-
+17:56:54 Build Finished (took 5s.476ms)
+

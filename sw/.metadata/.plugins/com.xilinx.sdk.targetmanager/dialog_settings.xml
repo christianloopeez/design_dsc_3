@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<item value="Local" key="App_Final-target"/>
+	<item value="Auto Detect" key="App_Final-device"/>
+	<item value="" key="App_Final-bmmFile"/>
+	<item value="false" key="App_Final-skip_rev_check"/>
+	<item value="App_Final" key="programfpga.sdxproject"/>
+	<item value="_ide/bitstream/design_1_wrapper.bit" key="App_Final-bitFile"/>
+	<item value="false" key="App_Final-partial_bit"/>
+</section>

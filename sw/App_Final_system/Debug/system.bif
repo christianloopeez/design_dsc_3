@@ -1,0 +1,7 @@
+/*Plataforma_Zybo*/
+the_ROM_image:
+{
+ [bootloader] <Plataforma_Zybo/boot/fsbl.elf>
+ <bitstream>
+ <elf,ps7_cortexa9_0>
+}

@@ -1,0 +1,951 @@
+Copyright 1986-2019 Xilinx, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2019.2 (win64) Build 2708876 Wed Nov  6 21:40:23 MST 2019
+| Date         : Wed Jun 17 17:55:14 2026
+| Host         : LAPTOP-E5BAQ96U running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7z010clg400-1
+------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'design_1_AXI_DSP_Filters_0_0'
+
+1. Summary
+----------
+
+SUCCESS in the conversion of design_1_AXI_DSP_Filters_0_0 (xilinx.com:user:AXI_DSP_Filters:1.0 (Rev. 2)) to Vivado generation flows.
+
+
+
+
+
+
+Copyright 1986-2019 Xilinx, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2019.2 (win64) Build 2708876 Wed Nov  6 21:40:23 MST 2019
+| Date         : Wed Jun 17 17:55:14 2026
+| Host         : LAPTOP-E5BAQ96U running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7z010clg400-1
+------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'design_1_AXI_ADC_Controller_0_2'
+
+1. Summary
+----------
+
+SUCCESS in the conversion of design_1_AXI_ADC_Controller_0_2 (xilinx.com:user:AXI_ADC_Controller:1.0 (Rev. 35)) to Vivado generation flows.
+
+
+
+
+
+
+Copyright 1986-2019 Xilinx, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2019.2 (win64) Build 2708876 Wed Nov  6 21:40:23 MST 2019
+| Date         : Wed Jun 17 15:37:59 2026
+| Host         : LAPTOP-E5BAQ96U running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7z010clg400-1
+------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'design_1_AXI_DSP_Filters_0_0'
+
+1. Summary
+----------
+
+SUCCESS in the conversion of design_1_AXI_DSP_Filters_0_0 (xilinx.com:user:AXI_DSP_Filters:1.0 (Rev. 2)) to Vivado generation flows.
+
+
+
+
+
+
+Copyright 1986-2019 Xilinx, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2019.2 (win64) Build 2708876 Wed Nov  6 21:40:23 MST 2019
+| Date         : Wed Jun 17 15:11:13 2026
+| Host         : LAPTOP-E5BAQ96U running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7z010clg400-1
+------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'design_1_AXI_DSP_Filters_0_0'
+
+1. Summary
+----------
+
+SUCCESS in the conversion of design_1_AXI_DSP_Filters_0_0 (xilinx.com:user:AXI_DSP_Filters:1.0 (Rev. 2)) to Vivado generation flows.
+
+
+
+
+
+
+Copyright 1986-2019 Xilinx, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2019.2 (win64) Build 2708876 Wed Nov  6 21:40:23 MST 2019
+| Date         : Wed Jun 17 12:58:46 2026
+| Host         : LAPTOP-E5BAQ96U running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7z010clg400-1
+------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'design_1_AXI_DSP_Filters_0_0'
+
+1. Summary
+----------
+
+SUCCESS in the conversion of design_1_AXI_DSP_Filters_0_0 (xilinx.com:user:AXI_DSP_Filters:1.0 (Rev. 2)) to Vivado generation flows.
+
+
+
+
+
+
+Copyright 1986-2019 Xilinx, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2019.2 (win64) Build 2708876 Wed Nov  6 21:40:23 MST 2019
+| Date         : Wed Jun 17 12:42:48 2026
+| Host         : LAPTOP-E5BAQ96U running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7z010clg400-1
+------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'design_1_AXI_DSP_Filters_0_0'
+
+1. Summary
+----------
+
+SUCCESS in the conversion of design_1_AXI_DSP_Filters_0_0 (xilinx.com:user:AXI_DSP_Filters:1.0 (Rev. 2)) to Vivado generation flows.
+
+
+
+
+
+
+Copyright 1986-2019 Xilinx, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2019.2 (win64) Build 2708876 Wed Nov  6 21:40:23 MST 2019
+| Date         : Wed Jun 17 12:38:04 2026
+| Host         : LAPTOP-E5BAQ96U running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7z010clg400-1
+------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'design_1_AXI_ADC_Controller_0_2'
+
+1. Summary
+----------
+
+SUCCESS in the conversion of design_1_AXI_ADC_Controller_0_2 (xilinx.com:user:AXI_ADC_Controller:1.0 (Rev. 35)) to Vivado generation flows.
+
+
+
+
+
+
+Copyright 1986-2019 Xilinx, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2019.2 (win64) Build 2708876 Wed Nov  6 21:40:23 MST 2019
+| Date         : Tue Apr 28 23:35:35 2026
+| Host         : LAPTOP-E5BAQ96U running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7z010clg400-1
+------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'design_1_AXI_ADC_Controller_0_2'
+
+1. Summary
+----------
+
+CAUTION (success, with warnings) in the upgrade of design_1_AXI_ADC_Controller_0_2 (xilinx.com:user:AXI_ADC_Controller:1.0) from (Rev. 34) to (Rev. 35)
+
+After upgrade, an IP may have parameter and port differences compared to the original customization. Please review the parameters within the IP customization GUI to ensure proper functionality. Also, please review the updated IP instantiation template to ensure proper connectivity, and update your design if required.
+
+2. Connection Warnings
+----------------------
+
+Detected external port differences while upgrading 'design_1_AXI_ADC_Controller_0_2'. These changes may impact your design.
+
+
+-Upgrade has added port 'DATA_OUT'
+
+-Upgrade has added port 'DRDY'
+
+
+
+
+
+
+
+Copyright 1986-2019 Xilinx, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2019.2 (win64) Build 2708876 Wed Nov  6 21:40:23 MST 2019
+| Date         : Tue Apr 28 18:39:30 2026
+| Host         : LAPTOP-E5BAQ96U running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7z010clg400-1
+------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'design_1_AXI_ADC_Controller_0_2'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of design_1_AXI_ADC_Controller_0_2 (xilinx.com:user:AXI_ADC_Controller:1.0) from (Rev. 33) to (Rev. 34)
+
+
+
+
+
+
+Copyright 1986-2019 Xilinx, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2019.2 (win64) Build 2708876 Wed Nov  6 21:40:23 MST 2019
+| Date         : Tue Apr 28 16:41:42 2026
+| Host         : LAPTOP-E5BAQ96U running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7z010clg400-1
+------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'design_1_AXI_ADC_Controller_0_2'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of design_1_AXI_ADC_Controller_0_2 (xilinx.com:user:AXI_ADC_Controller:1.0) from (Rev. 32) to (Rev. 33)
+
+
+
+
+
+
+Copyright 1986-2019 Xilinx, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2019.2 (win64) Build 2708876 Wed Nov  6 21:40:23 MST 2019
+| Date         : Tue Apr 28 16:23:03 2026
+| Host         : LAPTOP-E5BAQ96U running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7z010clg400-1
+------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'design_1_AXI_ADC_Controller_0_2'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of design_1_AXI_ADC_Controller_0_2 (xilinx.com:user:AXI_ADC_Controller:1.0) from (Rev. 31) to (Rev. 32)
+
+
+
+
+
+
+Copyright 1986-2019 Xilinx, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2019.2 (win64) Build 2708876 Wed Nov  6 21:40:23 MST 2019
+| Date         : Tue Apr 28 16:13:03 2026
+| Host         : LAPTOP-E5BAQ96U running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7z010clg400-1
+------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'design_1_AXI_ADC_Controller_0_2'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of design_1_AXI_ADC_Controller_0_2 (xilinx.com:user:AXI_ADC_Controller:1.0) from (Rev. 30) to (Rev. 31)
+
+
+
+
+
+
+Copyright 1986-2019 Xilinx, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2019.2 (win64) Build 2708876 Wed Nov  6 21:40:23 MST 2019
+| Date         : Tue Apr 28 16:09:46 2026
+| Host         : LAPTOP-E5BAQ96U running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7z010clg400-1
+------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'design_1_AXI_ADC_Controller_0_2'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of design_1_AXI_ADC_Controller_0_2 (xilinx.com:user:AXI_ADC_Controller:1.0) from (Rev. 29) to (Rev. 30)
+
+
+
+
+
+
+Copyright 1986-2019 Xilinx, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2019.2 (win64) Build 2708876 Wed Nov  6 21:40:23 MST 2019
+| Date         : Tue Apr 28 16:03:51 2026
+| Host         : LAPTOP-E5BAQ96U running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7z010clg400-1
+------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'design_1_AXI_DAC_Controller_0_0'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of design_1_AXI_DAC_Controller_0_0 (xilinx.com:user:AXI_DAC_Controller:1.0) from (Rev. 8) to (Rev. 9)
+
+
+
+
+
+
+Copyright 1986-2019 Xilinx, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2019.2 (win64) Build 2708876 Wed Nov  6 21:40:23 MST 2019
+| Date         : Tue Apr 28 16:00:46 2026
+| Host         : LAPTOP-E5BAQ96U running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7z010clg400-1
+------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'design_1_AXI_ADC_Controller_0_2'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of design_1_AXI_ADC_Controller_0_2 (xilinx.com:user:AXI_ADC_Controller:1.0) from (Rev. 28) to (Rev. 29)
+
+
+
+
+
+
+Copyright 1986-2019 Xilinx, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2019.2 (win64) Build 2708876 Wed Nov  6 21:40:23 MST 2019
+| Date         : Tue Apr 28 14:23:24 2026
+| Host         : LAPTOP-E5BAQ96U running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7z010clg400-1
+------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'design_1_AXI_DAC_Controller_0_0'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of design_1_AXI_DAC_Controller_0_0 (xilinx.com:user:AXI_DAC_Controller:1.0) from (Rev. 7) to (Rev. 8)
+
+
+
+
+
+
+Copyright 1986-2019 Xilinx, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2019.2 (win64) Build 2708876 Wed Nov  6 21:40:23 MST 2019
+| Date         : Tue Apr 28 14:01:09 2026
+| Host         : LAPTOP-E5BAQ96U running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7z010clg400-1
+------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'design_1_AXI_DAC_Controller_0_0'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of design_1_AXI_DAC_Controller_0_0 (xilinx.com:user:AXI_DAC_Controller:1.0) from (Rev. 6) to (Rev. 7)
+
+
+
+
+
+
+Copyright 1986-2019 Xilinx, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2019.2 (win64) Build 2708876 Wed Nov  6 21:40:23 MST 2019
+| Date         : Tue Apr 28 13:29:19 2026
+| Host         : LAPTOP-E5BAQ96U running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7z010clg400-1
+------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'design_1_AXI_DAC_Controller_0_0'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of design_1_AXI_DAC_Controller_0_0 (xilinx.com:user:AXI_DAC_Controller:1.0) from (Rev. 5) to (Rev. 6)
+
+
+
+
+
+
+Copyright 1986-2019 Xilinx, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2019.2 (win64) Build 2708876 Wed Nov  6 21:40:23 MST 2019
+| Date         : Tue Apr 28 12:49:57 2026
+| Host         : LAPTOP-E5BAQ96U running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7z010clg400-1
+------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'design_1_AXI_ADC_Controller_0_2'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of design_1_AXI_ADC_Controller_0_2 (xilinx.com:user:AXI_ADC_Controller:1.0) from (Rev. 27) to (Rev. 28)
+
+
+
+
+
+
+Copyright 1986-2019 Xilinx, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2019.2 (win64) Build 2708876 Wed Nov  6 21:40:23 MST 2019
+| Date         : Tue Apr 28 12:33:56 2026
+| Host         : LAPTOP-E5BAQ96U running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7z010clg400-1
+------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'design_1_AXI_ADC_Controller_0_2'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of design_1_AXI_ADC_Controller_0_2 (xilinx.com:user:AXI_ADC_Controller:1.0) from (Rev. 26) to (Rev. 27)
+
+
+
+
+
+
+Copyright 1986-2019 Xilinx, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2019.2 (win64) Build 2708876 Wed Nov  6 21:40:23 MST 2019
+| Date         : Tue Apr 28 12:26:55 2026
+| Host         : LAPTOP-E5BAQ96U running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7z010clg400-1
+------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'design_1_AXI_ADC_Controller_0_2'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of design_1_AXI_ADC_Controller_0_2 (xilinx.com:user:AXI_ADC_Controller:1.0) from (Rev. 25) to (Rev. 26)
+
+
+
+
+
+
+Copyright 1986-2019 Xilinx, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2019.2 (win64) Build 2708876 Wed Nov  6 21:40:23 MST 2019
+| Date         : Mon Apr 27 15:07:29 2026
+| Host         : LAPTOP-E5BAQ96U running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7z010clg400-1
+------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'design_1_AXI_ADC_Controller_0_2'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of design_1_AXI_ADC_Controller_0_2 (xilinx.com:user:AXI_ADC_Controller:1.0) from (Rev. 24) to (Rev. 25)
+
+
+
+
+
+
+Copyright 1986-2019 Xilinx, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2019.2 (win64) Build 2708876 Wed Nov  6 21:40:23 MST 2019
+| Date         : Mon Apr 27 14:44:31 2026
+| Host         : LAPTOP-E5BAQ96U running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7z010clg400-1
+------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'design_1_AXI_DAC_Controller_0_0'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of design_1_AXI_DAC_Controller_0_0 (xilinx.com:user:AXI_DAC_Controller:1.0) from (Rev. 4) to (Rev. 5)
+
+
+
+
+
+
+Copyright 1986-2019 Xilinx, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2019.2 (win64) Build 2708876 Wed Nov  6 21:40:23 MST 2019
+| Date         : Mon Apr 27 14:44:31 2026
+| Host         : LAPTOP-E5BAQ96U running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7z010clg400-1
+------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'design_1_AXI_ADC_Controller_0_2'
+
+1. Summary
+----------
+
+CAUTION (success, with warnings) in the upgrade of design_1_AXI_ADC_Controller_0_2 (xilinx.com:user:AXI_ADC_Controller:1.0) from (Rev. 22) to (Rev. 24)
+
+After upgrade, an IP may have parameter and port differences compared to the original customization. Please review the parameters within the IP customization GUI to ensure proper functionality. Also, please review the updated IP instantiation template to ensure proper connectivity, and update your design if required.
+
+2. Connection Warnings
+----------------------
+
+Detected external port differences while upgrading 'design_1_AXI_ADC_Controller_0_2'. These changes may impact your design.
+
+
+-Upgrade has renamed port 'sclk' as 'SCLK'
+
+-Upgrade has removed port 'cs_n'
+
+-Upgrade has removed port 'sdata'
+
+-Upgrade has added port 'CS'
+
+-Upgrade has added port 'D1'
+
+
+
+
+
+
+
+Copyright 1986-2019 Xilinx, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2019.2 (win64) Build 2708876 Wed Nov  6 21:40:23 MST 2019
+| Date         : Tue Apr 14 17:39:38 2026
+| Host         : LAPTOP-E5BAQ96U running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7z010clg400-1
+------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'design_1_AXI_ADC_Controller_0_2'
+
+1. Summary
+----------
+
+SUCCESS in the conversion of design_1_AXI_ADC_Controller_0_2 (xilinx.com:user:AXI_ADC_Controller:1.0 (Rev. 22)) to Vivado generation flows.
+
+
+
+
+
+
+Copyright 1986-2019 Xilinx, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2019.2 (win64) Build 2708876 Wed Nov  6 21:40:23 MST 2019
+| Date         : Tue Dec 16 22:13:34 2025
+| Host         : LAPTOP-E5BAQ96U running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7z010clg400-1
+------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'design_1_AXI_ADC_Controller_0_2'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of design_1_AXI_ADC_Controller_0_2 (xilinx.com:user:AXI_ADC_Controller:1.0) from (Rev. 21) to (Rev. 22)
+
+
+
+
+
+
+Copyright 1986-2019 Xilinx, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2019.2 (win64) Build 2708876 Wed Nov  6 21:40:23 MST 2019
+| Date         : Tue Dec 16 22:03:55 2025
+| Host         : LAPTOP-E5BAQ96U running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7z010clg400-1
+------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'design_1_AXI_ADC_Controller_0_2'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of design_1_AXI_ADC_Controller_0_2 (xilinx.com:user:AXI_ADC_Controller:1.0) from (Rev. 20) to (Rev. 21)
+
+
+
+
+
+
+Copyright 1986-2019 Xilinx, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2019.2 (win64) Build 2708876 Wed Nov  6 21:40:23 MST 2019
+| Date         : Tue Dec 16 21:46:48 2025
+| Host         : LAPTOP-E5BAQ96U running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7z010clg400-1
+------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'design_1_AXI_ADC_Controller_0_2'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of design_1_AXI_ADC_Controller_0_2 (xilinx.com:user:AXI_ADC_Controller:1.0) from (Rev. 19) to (Rev. 20)
+
+
+
+
+
+
+Copyright 1986-2019 Xilinx, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2019.2 (win64) Build 2708876 Wed Nov  6 21:40:23 MST 2019
+| Date         : Tue Dec 16 21:38:08 2025
+| Host         : LAPTOP-E5BAQ96U running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7z010clg400-1
+------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'design_1_AXI_ADC_Controller_0_2'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of design_1_AXI_ADC_Controller_0_2 (xilinx.com:user:AXI_ADC_Controller:1.0) from (Rev. 18) to (Rev. 19)
+
+
+
+
+
+
+Copyright 1986-2019 Xilinx, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2019.2 (win64) Build 2708876 Wed Nov  6 21:40:23 MST 2019
+| Date         : Tue Dec 16 21:28:45 2025
+| Host         : LAPTOP-E5BAQ96U running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7z010clg400-1
+------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'design_1_AXI_ADC_Controller_0_2'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of design_1_AXI_ADC_Controller_0_2 (xilinx.com:user:AXI_ADC_Controller:1.0) from (Rev. 17) to (Rev. 18)
+
+
+
+
+
+
+Copyright 1986-2019 Xilinx, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2019.2 (win64) Build 2708876 Wed Nov  6 21:40:23 MST 2019
+| Date         : Tue Dec 16 21:13:52 2025
+| Host         : LAPTOP-E5BAQ96U running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7z010clg400-1
+------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'design_1_AXI_ADC_Controller_0_2'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of design_1_AXI_ADC_Controller_0_2 (xilinx.com:user:AXI_ADC_Controller:1.0) from (Rev. 16) to (Rev. 17)
+
+
+
+
+
+
+Copyright 1986-2019 Xilinx, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2019.2 (win64) Build 2708876 Wed Nov  6 21:40:23 MST 2019
+| Date         : Tue Dec 16 21:10:41 2025
+| Host         : LAPTOP-E5BAQ96U running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7z010clg400-1
+------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'design_1_AXI_ADC_Controller_0_2'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of design_1_AXI_ADC_Controller_0_2 (xilinx.com:user:AXI_ADC_Controller:1.0) from (Rev. 15) to (Rev. 16)
+
+
+
+
+
+
+Copyright 1986-2019 Xilinx, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2019.2 (win64) Build 2708876 Wed Nov  6 21:40:23 MST 2019
+| Date         : Tue Dec 16 21:01:01 2025
+| Host         : LAPTOP-E5BAQ96U running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7z010clg400-1
+------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'design_1_AXI_ADC_Controller_0_2'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of design_1_AXI_ADC_Controller_0_2 (xilinx.com:user:AXI_ADC_Controller:1.0) from (Rev. 14) to (Rev. 15)
+
+
+
+
+
+
+Copyright 1986-2019 Xilinx, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2019.2 (win64) Build 2708876 Wed Nov  6 21:40:23 MST 2019
+| Date         : Tue Dec 16 20:51:44 2025
+| Host         : LAPTOP-E5BAQ96U running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7z010clg400-1
+------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'design_1_AXI_ADC_Controller_0_2'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of design_1_AXI_ADC_Controller_0_2 (xilinx.com:user:AXI_ADC_Controller:1.0) from (Rev. 13) to (Rev. 14)
+
+
+
+
+
+
+Copyright 1986-2019 Xilinx, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2019.2 (win64) Build 2708876 Wed Nov  6 21:40:23 MST 2019
+| Date         : Tue Dec 16 20:38:28 2025
+| Host         : LAPTOP-E5BAQ96U running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7z010clg400-1
+------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'design_1_AXI_ADC_Controller_0_2'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of design_1_AXI_ADC_Controller_0_2 (xilinx.com:user:AXI_ADC_Controller:1.0) from (Rev. 12) to (Rev. 13)
+
+
+
+
+
+
+Copyright 1986-2019 Xilinx, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2019.2 (win64) Build 2708876 Wed Nov  6 21:40:23 MST 2019
+| Date         : Tue Dec 16 20:27:47 2025
+| Host         : LAPTOP-E5BAQ96U running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7z010clg400-1
+------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'design_1_AXI_ADC_Controller_0_2'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of design_1_AXI_ADC_Controller_0_2 (xilinx.com:user:AXI_ADC_Controller:1.0) from (Rev. 11) to (Rev. 12)
+
+
+
+
+
+
+Copyright 1986-2019 Xilinx, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2019.2 (win64) Build 2708876 Wed Nov  6 21:40:23 MST 2019
+| Date         : Tue Dec 16 20:08:14 2025
+| Host         : LAPTOP-E5BAQ96U running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7z010clg400-1
+------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'design_1_AXI_ADC_Controller_0_2'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of design_1_AXI_ADC_Controller_0_2 (xilinx.com:user:AXI_ADC_Controller:1.0) from (Rev. 10) to (Rev. 11)
+
+
+
+
+
+
+Copyright 1986-2019 Xilinx, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2019.2 (win64) Build 2708876 Wed Nov  6 21:40:23 MST 2019
+| Date         : Tue Dec 16 20:05:04 2025
+| Host         : LAPTOP-E5BAQ96U running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7z010clg400-1
+------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'design_1_AXI_ADC_Controller_0_2'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of design_1_AXI_ADC_Controller_0_2 (xilinx.com:user:AXI_ADC_Controller:1.0) from (Rev. 9) to (Rev. 10)
+
+
+
+
+
+
+Copyright 1986-2019 Xilinx, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2019.2 (win64) Build 2708876 Wed Nov  6 21:40:23 MST 2019
+| Date         : Tue Dec 16 19:22:20 2025
+| Host         : LAPTOP-E5BAQ96U running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7z010clg400-1
+------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'design_1_AXI_ADC_Controller_0_2'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of design_1_AXI_ADC_Controller_0_2 (xilinx.com:user:AXI_ADC_Controller:1.0) from (Rev. 8) to (Rev. 9)
+
+
+
+
+
+
+Copyright 1986-2019 Xilinx, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2019.2 (win64) Build 2708876 Wed Nov  6 21:40:23 MST 2019
+| Date         : Tue Dec 16 18:43:37 2025
+| Host         : LAPTOP-E5BAQ96U running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7z010clg400-1
+------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'design_1_AXI_DAC_Controller_0_0'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of design_1_AXI_DAC_Controller_0_0 (xilinx.com:user:AXI_DAC_Controller:1.0) from (Rev. 3) to (Rev. 4)
+
+
+
+
+
+
+Copyright 1986-2019 Xilinx, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2019.2 (win64) Build 2708876 Wed Nov  6 21:40:23 MST 2019
+| Date         : Tue Dec 16 18:37:07 2025
+| Host         : LAPTOP-E5BAQ96U running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7z010clg400-1
+------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'design_1_AXI_DAC_Controller_0_0'
+
+1. Summary
+----------
+
+CAUTION (success, with warnings) in the upgrade of design_1_AXI_DAC_Controller_0_0 (xilinx.com:user:AXI_DAC_Controller:1.0) from (Rev. 2) to (Rev. 3)
+
+After upgrade, an IP may have parameter and port differences compared to the original customization. Please review the parameters within the IP customization GUI to ensure proper functionality. Also, please review the updated IP instantiation template to ensure proper connectivity, and update your design if required.
+
+2. Connection Warnings
+----------------------
+
+Detected external port differences while upgrading 'design_1_AXI_DAC_Controller_0_0'. These changes may impact your design.
+
+
+-Upgrade has removed port 'PMOD_CLK_OUT'
+
+-Upgrade has removed port 'PMOD_D1'
+
+-Upgrade has removed port 'PMOD_nSYNC'
+
+-Upgrade has added port 'dac_din'
+
+-Upgrade has added port 'dac_sclk'
+
+-Upgrade has added port 'dac_sync_n'
+
+
+
+
+
+
+
+Copyright 1986-2019 Xilinx, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2019.2 (win64) Build 2708876 Wed Nov  6 21:40:23 MST 2019
+| Date         : Tue Dec 16 18:09:38 2025
+| Host         : LAPTOP-E5BAQ96U running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7z010clg400-1
+------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'design_1_AXI_ADC_Controller_0_2'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of design_1_AXI_ADC_Controller_0_2 (xilinx.com:user:AXI_ADC_Controller:1.0) from (Rev. 7) to (Rev. 8)
+
+
+
+
+
+
+Copyright 1986-2019 Xilinx, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2019.2 (win64) Build 2708876 Wed Nov  6 21:40:23 MST 2019
+| Date         : Tue Dec 16 17:50:02 2025
+| Host         : LAPTOP-E5BAQ96U running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7z010clg400-1
+------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'design_1_AXI_ADC_Controller_0_2'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of design_1_AXI_ADC_Controller_0_2 (xilinx.com:user:AXI_ADC_Controller:1.0) from (Rev. 6) to (Rev. 7)
+

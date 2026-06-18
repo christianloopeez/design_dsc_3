@@ -1,0 +1,143 @@
+timestamp=[2025-12-15 17:40:32], mode=WORKBENCH_START, duration=0:00:04.375, duration_ms=4375, data={}
+timestamp=[2025-12-15 17:40:32], mode=WORKBENCH_UI_INIT, duration=0:00:00.386, duration_ms=386, data={editors_count=0, platform_editors_count=0, projects_count=0, platform_projects_count=0, active_platform_editor=false, projects=}
+timestamp=[2025-12-15 17:44:47], mode=PLATFORM_CREATION, duration=0:00:15.266, duration_ms=15266, data={platform_source=dsa, os=standalone, processor=ps7_cortexa9, platform=null}
+timestamp=[2025-12-15 17:46:00], mode=PLATFORM_GENERATION, duration=0:00:46.637, duration_ms=46637, data={name=Plataforma_Zybo}
+timestamp=[2025-12-15 17:46:36], mode=APP_CREATION, duration=0:00:07.508, duration_ms=7508, data={name=App_Final, project_type=sdk, os=standalone, processor=cortex-a9, runtime=C/C++, platform=Plataforma_Zybo, application_type=application}
+timestamp=[2025-12-15 18:16:41], mode=PLATFORM_GENERATION, duration=0:00:01.679, duration_ms=1679, data={name=Plataforma_Zybo}
+timestamp=[2025-12-15 18:19:43], mode=PLATFORM_GENERATION, duration=0:00:45.054, duration_ms=45054, data={name=Plataforma_Zybo}
+timestamp=[2025-12-15 18:54:16], mode=PLATFORM_GENERATION, duration=0:01:15.826, duration_ms=75826, data={name=Plataforma_Zybo}
+timestamp=[2025-12-15 18:54:49], mode=WORKBENCH_START, duration=0:00:08.199, duration_ms=8199, data={}
+timestamp=[2025-12-15 18:54:50], mode=WORKBENCH_UI_INIT, duration=0:00:00.976, duration_ms=976, data={editors_count=4, platform_editors_count=1, projects_count=4, platform_projects_count=1, active_platform_editor=false, projects=App_Final,App_Final_system,Plataforma_Zybo,RemoteSystemsTempFiles}
+timestamp=[2025-12-15 18:55:54], mode=PLATFORM_GENERATION, duration=0:00:49.690, duration_ms=49690, data={name=Plataforma_Zybo}
+timestamp=[2025-12-15 19:15:42], mode=WORKBENCH_START, duration=0:00:12.231, duration_ms=12231, data={}
+timestamp=[2025-12-15 19:15:44], mode=WORKBENCH_UI_INIT, duration=0:00:01.045, duration_ms=1045, data={editors_count=4, platform_editors_count=1, projects_count=4, platform_projects_count=1, active_platform_editor=false, projects=App_Final,App_Final_system,Plataforma_Zybo,RemoteSystemsTempFiles}
+timestamp=[2025-12-15 19:16:22], mode=PLATFORM_GENERATION, duration=0:00:03.877, duration_ms=3877, data={name=Plataforma_Zybo}
+timestamp=[2025-12-15 19:17:13], mode=PLATFORM_GENERATION, duration=0:00:50.584, duration_ms=50584, data={name=Plataforma_Zybo}
+timestamp=[2025-12-15 19:32:06], mode=PLATFORM_GENERATION, duration=0:00:02.834, duration_ms=2834, data={name=Plataforma_Zybo}
+timestamp=[2025-12-15 19:33:03], mode=PLATFORM_GENERATION, duration=0:00:54.058, duration_ms=54058, data={name=Plataforma_Zybo}
+timestamp=[2025-12-15 19:54:32], mode=PLATFORM_GENERATION, duration=0:00:02.684, duration_ms=2684, data={name=Plataforma_Zybo}
+timestamp=[2025-12-15 19:55:43], mode=PLATFORM_GENERATION, duration=0:00:02.639, duration_ms=2639, data={name=Plataforma_Zybo}
+timestamp=[2025-12-15 19:57:18], mode=PLATFORM_GENERATION, duration=0:00:56.033, duration_ms=56033, data={name=Plataforma_Zybo}
+timestamp=[2025-12-15 20:20:10], mode=PLATFORM_GENERATION, duration=0:00:01.757, duration_ms=1757, data={name=Plataforma_Zybo}
+timestamp=[2025-12-15 20:21:12], mode=PLATFORM_GENERATION, duration=0:00:44.748, duration_ms=44748, data={name=Plataforma_Zybo}
+timestamp=[2025-12-15 22:04:13], mode=WORKBENCH_START, duration=0:00:10.545, duration_ms=10545, data={}
+timestamp=[2025-12-15 22:04:13], mode=WORKBENCH_UI_INIT, duration=0:00:00.922, duration_ms=922, data={editors_count=4, platform_editors_count=1, projects_count=4, platform_projects_count=1, active_platform_editor=false, projects=App_Final,App_Final_system,Plataforma_Zybo,RemoteSystemsTempFiles}
+timestamp=[2025-12-15 22:36:34], mode=WORKBENCH_START, duration=0:00:09.761, duration_ms=9761, data={}
+timestamp=[2025-12-15 22:36:35], mode=WORKBENCH_UI_INIT, duration=0:00:00.826, duration_ms=826, data={editors_count=4, platform_editors_count=1, projects_count=4, platform_projects_count=1, active_platform_editor=false, projects=App_Final,App_Final_system,Plataforma_Zybo,RemoteSystemsTempFiles}
+timestamp=[2025-12-15 22:38:03], mode=PLATFORM_GENERATION, duration=0:00:27.903, duration_ms=27903, data={name=Plataforma_Zybo}
+timestamp=[2025-12-15 22:40:38], mode=PLATFORM_GENERATION, duration=0:00:01.591, duration_ms=1591, data={name=Plataforma_Zybo}
+timestamp=[2025-12-15 22:40:56], mode=PLATFORM_GENERATION, duration=0:00:01.711, duration_ms=1711, data={name=Plataforma_Zybo}
+timestamp=[2025-12-15 22:41:47], mode=PLATFORM_GENERATION, duration=0:00:47.605, duration_ms=47605, data={name=Plataforma_Zybo}
+timestamp=[2025-12-16 10:48:30], mode=WORKBENCH_START, duration=0:00:14.172, duration_ms=14172, data={}
+timestamp=[2025-12-16 10:48:30], mode=WORKBENCH_UI_INIT, duration=0:00:00.959, duration_ms=959, data={editors_count=4, platform_editors_count=1, projects_count=4, platform_projects_count=1, active_platform_editor=false, projects=App_Final,App_Final_system,Plataforma_Zybo,RemoteSystemsTempFiles}
+timestamp=[2025-12-16 11:11:48], mode=PLATFORM_GENERATION, duration=0:00:06.595, duration_ms=6595, data={name=Plataforma_Zybo}
+timestamp=[2025-12-16 11:13:09], mode=PLATFORM_GENERATION, duration=0:00:55.474, duration_ms=55474, data={name=Plataforma_Zybo}
+timestamp=[2025-12-16 11:43:35], mode=PLATFORM_GENERATION, duration=0:00:01.650, duration_ms=1650, data={name=Plataforma_Zybo}
+timestamp=[2025-12-16 11:44:28], mode=PLATFORM_GENERATION, duration=0:00:47.923, duration_ms=47923, data={name=Plataforma_Zybo}
+timestamp=[2025-12-16 11:52:47], mode=PLATFORM_GENERATION, duration=0:00:01.660, duration_ms=1660, data={name=Plataforma_Zybo}
+timestamp=[2025-12-16 12:04:03], mode=WORKBENCH_START, duration=0:00:09.225, duration_ms=9225, data={}
+timestamp=[2025-12-16 12:04:03], mode=WORKBENCH_UI_INIT, duration=0:00:00.840, duration_ms=840, data={editors_count=4, platform_editors_count=1, projects_count=4, platform_projects_count=1, active_platform_editor=false, projects=App_Final,App_Final_system,Plataforma_Zybo,RemoteSystemsTempFiles}
+timestamp=[2025-12-16 12:05:20], mode=PLATFORM_GENERATION, duration=0:00:45.283, duration_ms=45283, data={name=Plataforma_Zybo}
+timestamp=[2025-12-16 12:46:42], mode=PLATFORM_GENERATION, duration=0:00:02.080, duration_ms=2080, data={name=Plataforma_Zybo}
+timestamp=[2025-12-16 12:47:53], mode=PLATFORM_GENERATION, duration=0:00:49.715, duration_ms=49715, data={name=Plataforma_Zybo}
+timestamp=[2025-12-16 13:44:50], mode=PLATFORM_GENERATION, duration=0:00:01.944, duration_ms=1944, data={name=Plataforma_Zybo}
+timestamp=[2025-12-16 14:08:35], mode=PLATFORM_GENERATION, duration=0:00:01.869, duration_ms=1869, data={name=Plataforma_Zybo}
+timestamp=[2025-12-16 15:02:39], mode=PLATFORM_GENERATION, duration=0:00:01.675, duration_ms=1675, data={name=Plataforma_Zybo}
+timestamp=[2025-12-16 15:12:50], mode=PLATFORM_GENERATION, duration=0:00:01.630, duration_ms=1630, data={name=Plataforma_Zybo}
+timestamp=[2025-12-16 15:12:57], mode=PLATFORM_GENERATION, duration=0:00:01.697, duration_ms=1697, data={name=Plataforma_Zybo}
+timestamp=[2025-12-16 15:13:46], mode=PLATFORM_GENERATION, duration=0:00:46.410, duration_ms=46410, data={name=Plataforma_Zybo}
+timestamp=[2025-12-16 15:36:48], mode=PLATFORM_GENERATION, duration=0:00:01.618, duration_ms=1618, data={name=Plataforma_Zybo}
+timestamp=[2025-12-16 15:41:15], mode=PLATFORM_GENERATION, duration=0:00:45.561, duration_ms=45561, data={name=Plataforma_Zybo}
+timestamp=[2025-12-16 17:57:37], mode=WORKBENCH_START, duration=0:00:12.078, duration_ms=12078, data={}
+timestamp=[2025-12-16 17:57:38], mode=WORKBENCH_UI_INIT, duration=0:00:00.874, duration_ms=874, data={editors_count=4, platform_editors_count=1, projects_count=4, platform_projects_count=1, active_platform_editor=false, projects=App_Final,App_Final_system,Plataforma_Zybo,RemoteSystemsTempFiles}
+timestamp=[2025-12-16 17:58:56], mode=PLATFORM_GENERATION, duration=0:00:01.801, duration_ms=1801, data={name=Plataforma_Zybo}
+timestamp=[2025-12-16 18:16:00], mode=PLATFORM_GENERATION, duration=0:00:01.673, duration_ms=1673, data={name=Plataforma_Zybo}
+timestamp=[2025-12-16 18:17:36], mode=PLATFORM_GENERATION, duration=0:00:46.503, duration_ms=46503, data={name=Plataforma_Zybo}
+timestamp=[2025-12-16 18:48:48], mode=WORKBENCH_START, duration=0:00:09.096, duration_ms=9096, data={}
+timestamp=[2025-12-16 18:48:49], mode=WORKBENCH_UI_INIT, duration=0:00:00.947, duration_ms=947, data={editors_count=6, platform_editors_count=3, projects_count=4, platform_projects_count=1, active_platform_editor=true, projects=App_Final,App_Final_system,Plataforma_Zybo,RemoteSystemsTempFiles}
+timestamp=[2025-12-16 18:49:07], mode=PLATFORM_GENERATION, duration=0:00:01.780, duration_ms=1780, data={name=Plataforma_Zybo}
+timestamp=[2025-12-16 18:49:58], mode=PLATFORM_GENERATION, duration=0:00:03.448, duration_ms=3448, data={name=Plataforma_Zybo}
+timestamp=[2025-12-16 18:50:14], mode=PLATFORM_GENERATION, duration=0:00:03.496, duration_ms=3496, data={name=Plataforma_Zybo}
+timestamp=[2025-12-16 18:51:31], mode=PLATFORM_GENERATION, duration=0:00:45.571, duration_ms=45571, data={name=Plataforma_Zybo}
+timestamp=[2025-12-16 19:26:40], mode=PLATFORM_GENERATION, duration=0:00:01.541, duration_ms=1541, data={name=Plataforma_Zybo}
+timestamp=[2025-12-16 19:36:53], mode=PLATFORM_GENERATION, duration=0:00:01.699, duration_ms=1699, data={name=Plataforma_Zybo}
+timestamp=[2025-12-16 19:37:53], mode=PLATFORM_GENERATION, duration=0:00:46.360, duration_ms=46360, data={name=Plataforma_Zybo}
+timestamp=[2025-12-16 20:13:54], mode=PLATFORM_GENERATION, duration=0:00:01.597, duration_ms=1597, data={name=Plataforma_Zybo}
+timestamp=[2025-12-16 20:32:31], mode=PLATFORM_GENERATION, duration=0:00:01.574, duration_ms=1574, data={name=Plataforma_Zybo}
+timestamp=[2025-12-16 20:43:14], mode=PLATFORM_GENERATION, duration=0:00:01.582, duration_ms=1582, data={name=Plataforma_Zybo}
+timestamp=[2025-12-16 20:55:58], mode=PLATFORM_GENERATION, duration=0:00:01.584, duration_ms=1584, data={name=Plataforma_Zybo}
+timestamp=[2025-12-16 21:05:56], mode=PLATFORM_GENERATION, duration=0:00:01.604, duration_ms=1604, data={name=Plataforma_Zybo}
+timestamp=[2025-12-16 21:19:13], mode=PLATFORM_GENERATION, duration=0:00:01.730, duration_ms=1730, data={name=Plataforma_Zybo}
+timestamp=[2025-12-16 21:33:52], mode=PLATFORM_GENERATION, duration=0:00:01.583, duration_ms=1583, data={name=Plataforma_Zybo}
+timestamp=[2025-12-16 21:42:24], mode=PLATFORM_GENERATION, duration=0:00:01.649, duration_ms=1649, data={name=Plataforma_Zybo}
+timestamp=[2025-12-16 21:51:44], mode=PLATFORM_GENERATION, duration=0:00:01.637, duration_ms=1637, data={name=Plataforma_Zybo}
+timestamp=[2025-12-16 22:08:04], mode=PLATFORM_GENERATION, duration=0:00:01.607, duration_ms=1607, data={name=Plataforma_Zybo}
+timestamp=[2025-12-16 22:18:33], mode=PLATFORM_GENERATION, duration=0:00:01.637, duration_ms=1637, data={name=Plataforma_Zybo}
+timestamp=[2026-04-28 10:54:54], mode=WORKBENCH_START, duration=0:00:13.313, duration_ms=13313, data={}
+timestamp=[2026-04-28 10:54:55], mode=WORKBENCH_UI_INIT, duration=0:00:00.968, duration_ms=968, data={editors_count=5, platform_editors_count=2, projects_count=4, platform_projects_count=1, active_platform_editor=false, projects=App_Final,App_Final_system,Plataforma_Zybo,RemoteSystemsTempFiles}
+timestamp=[2026-04-28 11:02:01], mode=PLATFORM_GENERATION, duration=0:00:06.780, duration_ms=6780, data={name=Plataforma_Zybo}
+timestamp=[2026-04-28 11:02:58], mode=PLATFORM_GENERATION, duration=0:00:57.751, duration_ms=57751, data={name=Plataforma_Zybo}
+timestamp=[2026-04-28 11:03:26], mode=PLATFORM_GENERATION, duration=0:00:01.746, duration_ms=1746, data={name=Plataforma_Zybo}
+timestamp=[2026-04-28 11:07:32], mode=PLATFORM_GENERATION, duration=0:00:01.791, duration_ms=1791, data={name=Plataforma_Zybo}
+timestamp=[2026-04-28 11:10:08], mode=PLATFORM_GENERATION, duration=0:00:01.805, duration_ms=1805, data={name=Plataforma_Zybo}
+timestamp=[2026-04-28 11:39:58], mode=PLATFORM_GENERATION, duration=0:00:01.846, duration_ms=1846, data={name=Plataforma_Zybo}
+timestamp=[2026-04-28 11:40:54], mode=PLATFORM_GENERATION, duration=0:00:50.046, duration_ms=50046, data={name=Plataforma_Zybo}
+timestamp=[2026-04-28 11:42:41], mode=PLATFORM_GENERATION, duration=0:00:01.791, duration_ms=1791, data={name=Plataforma_Zybo}
+timestamp=[2026-04-28 11:43:44], mode=PLATFORM_GENERATION, duration=0:00:50.164, duration_ms=50164, data={name=Plataforma_Zybo}
+timestamp=[2026-04-28 11:59:17], mode=PLATFORM_GENERATION, duration=0:00:01.982, duration_ms=1982, data={name=Plataforma_Zybo}
+timestamp=[2026-04-28 11:59:23], mode=PLATFORM_GENERATION, duration=0:00:01.783, duration_ms=1783, data={name=Plataforma_Zybo}
+timestamp=[2026-04-28 12:00:55], mode=PLATFORM_GENERATION, duration=0:00:50.115, duration_ms=50115, data={name=Plataforma_Zybo}
+timestamp=[2026-04-28 12:38:51], mode=PLATFORM_GENERATION, duration=0:00:01.806, duration_ms=1806, data={name=Plataforma_Zybo}
+timestamp=[2026-04-28 12:55:47], mode=PLATFORM_GENERATION, duration=0:00:01.883, duration_ms=1883, data={name=Plataforma_Zybo}
+timestamp=[2026-04-28 13:35:00], mode=PLATFORM_GENERATION, duration=0:00:01.801, duration_ms=1801, data={name=Plataforma_Zybo}
+timestamp=[2026-04-28 14:12:33], mode=PLATFORM_GENERATION, duration=0:00:01.792, duration_ms=1792, data={name=Plataforma_Zybo}
+timestamp=[2026-04-28 14:27:59], mode=PLATFORM_GENERATION, duration=0:00:01.810, duration_ms=1810, data={name=Plataforma_Zybo}
+timestamp=[2026-04-28 16:27:42], mode=WORKBENCH_START, duration=0:00:12.591, duration_ms=12591, data={}
+timestamp=[2026-04-28 16:27:43], mode=WORKBENCH_UI_INIT, duration=0:00:01.118, duration_ms=1118, data={editors_count=6, platform_editors_count=4, projects_count=4, platform_projects_count=1, active_platform_editor=true, projects=App_Final,App_Final_system,Plataforma_Zybo,RemoteSystemsTempFiles}
+timestamp=[2026-04-28 16:29:00], mode=PLATFORM_GENERATION, duration=0:00:28.513, duration_ms=28513, data={name=Plataforma_Zybo}
+timestamp=[2026-04-28 18:34:34], mode=PLATFORM_GENERATION, duration=0:00:01.664, duration_ms=1664, data={name=Plataforma_Zybo}
+timestamp=[2026-04-28 18:43:45], mode=PLATFORM_GENERATION, duration=0:00:01.639, duration_ms=1639, data={name=Plataforma_Zybo}
+timestamp=[2026-04-28 23:43:26], mode=PLATFORM_GENERATION, duration=0:00:04.169, duration_ms=4169, data={name=Plataforma_Zybo}
+timestamp=[2026-04-28 23:44:19], mode=PLATFORM_GENERATION, duration=0:00:01.536, duration_ms=1536, data={name=Plataforma_Zybo}
+timestamp=[2026-04-28 23:44:59], mode=PLATFORM_GENERATION, duration=0:00:02.938, duration_ms=2938, data={name=Plataforma_Zybo}
+timestamp=[2026-04-28 23:46:41], mode=PLATFORM_GENERATION, duration=0:00:01.551, duration_ms=1551, data={name=Plataforma_Zybo}
+timestamp=[2026-04-28 23:46:49], mode=PLATFORM_GENERATION, duration=0:00:01.551, duration_ms=1551, data={name=Plataforma_Zybo}
+timestamp=[2026-04-28 23:47:05], mode=PLATFORM_GENERATION, duration=0:00:01.536, duration_ms=1536, data={name=Plataforma_Zybo}
+timestamp=[2026-04-28 23:47:48], mode=PLATFORM_GENERATION, duration=0:00:02.910, duration_ms=2910, data={name=Plataforma_Zybo}
+timestamp=[2026-04-28 23:48:13], mode=PLATFORM_GENERATION, duration=0:00:01.534, duration_ms=1534, data={name=Plataforma_Zybo}
+timestamp=[2026-04-28 23:48:39], mode=PLATFORM_GENERATION, duration=0:00:01.537, duration_ms=1537, data={name=Plataforma_Zybo}
+timestamp=[2026-04-28 23:49:33], mode=WORKBENCH_START, duration=0:00:10.741, duration_ms=10741, data={}
+timestamp=[2026-04-28 23:49:34], mode=WORKBENCH_UI_INIT, duration=0:00:00.859, duration_ms=859, data={editors_count=2, platform_editors_count=0, projects_count=4, platform_projects_count=1, active_platform_editor=false, projects=App_Final,App_Final_system,Plataforma_Zybo,RemoteSystemsTempFiles}
+timestamp=[2026-04-28 23:50:01], mode=PLATFORM_GENERATION, duration=0:00:02.974, duration_ms=2974, data={name=Plataforma_Zybo}
+timestamp=[2026-04-28 23:50:22], mode=PLATFORM_GENERATION, duration=0:00:03.599, duration_ms=3599, data={name=Plataforma_Zybo}
+timestamp=[2026-04-28 23:52:19], mode=PLATFORM_GENERATION, duration=0:00:02.894, duration_ms=2894, data={name=Plataforma_Zybo}
+timestamp=[2026-04-28 23:52:32], mode=PLATFORM_GENERATION, duration=0:00:03.594, duration_ms=3594, data={name=Plataforma_Zybo}
+timestamp=[2026-04-28 23:53:20], mode=PLATFORM_GENERATION, duration=0:00:03.587, duration_ms=3587, data={name=Plataforma_Zybo}
+timestamp=[2026-04-28 23:54:10], mode=PLATFORM_GENERATION, duration=0:00:02.799, duration_ms=2799, data={name=Plataforma_Zybo}
+timestamp=[2026-04-28 23:55:03], mode=PLATFORM_GENERATION, duration=0:00:03.593, duration_ms=3593, data={name=Plataforma_Zybo}
+timestamp=[2026-04-28 23:57:40], mode=PLATFORM_GENERATION, duration=0:00:01.675, duration_ms=1675, data={name=Plataforma_Zybo}
+timestamp=[2026-04-28 23:58:12], mode=PLATFORM_GENERATION, duration=0:00:02.867, duration_ms=2867, data={name=Plataforma_Zybo}
+timestamp=[2026-04-28 23:58:35], mode=PLATFORM_GENERATION, duration=0:00:03.527, duration_ms=3527, data={name=Plataforma_Zybo}
+timestamp=[2026-04-28 23:59:12], mode=PLATFORM_GENERATION, duration=0:00:03.713, duration_ms=3713, data={name=Plataforma_Zybo}
+timestamp=[2026-04-29 10:18:20], mode=WORKBENCH_START, duration=0:00:12.935, duration_ms=12935, data={}
+timestamp=[2026-04-29 10:18:21], mode=WORKBENCH_UI_INIT, duration=0:00:00.816, duration_ms=816, data={editors_count=2, platform_editors_count=0, projects_count=4, platform_projects_count=1, active_platform_editor=false, projects=App_Final,App_Final_system,Plataforma_Zybo,RemoteSystemsTempFiles}
+timestamp=[2026-04-29 10:20:35], mode=PLATFORM_GENERATION, duration=0:01:09.741, duration_ms=69741, data={name=Plataforma_Zybo}
+timestamp=[2026-04-29 10:48:36], mode=PLATFORM_GENERATION, duration=0:00:01.863, duration_ms=1863, data={name=Plataforma_Zybo}
+timestamp=[2026-04-29 10:49:33], mode=PLATFORM_GENERATION, duration=0:00:49.437, duration_ms=49437, data={name=Plataforma_Zybo}
+timestamp=[2026-06-16 23:29:05], mode=WORKBENCH_START, duration=0:00:13.222, duration_ms=13222, data={}
+timestamp=[2026-06-16 23:29:06], mode=WORKBENCH_UI_INIT, duration=0:00:01.009, duration_ms=1009, data={editors_count=5, platform_editors_count=3, projects_count=4, platform_projects_count=1, active_platform_editor=false, projects=App_Final,App_Final_system,Plataforma_Zybo,RemoteSystemsTempFiles}
+timestamp=[2026-06-17 11:55:32], mode=WORKBENCH_START, duration=0:00:13.944, duration_ms=13944, data={}
+timestamp=[2026-06-17 11:55:33], mode=WORKBENCH_UI_INIT, duration=0:00:01.233, duration_ms=1233, data={editors_count=6, platform_editors_count=4, projects_count=4, platform_projects_count=1, active_platform_editor=true, projects=App_Final,App_Final_system,Plataforma_Zybo,RemoteSystemsTempFiles}
+timestamp=[2026-06-17 13:07:04], mode=PLATFORM_GENERATION, duration=0:00:03.989, duration_ms=3989, data={name=Plataforma_Zybo}
+timestamp=[2026-06-17 13:09:18], mode=PLATFORM_GENERATION, duration=0:00:51.932, duration_ms=51932, data={name=Plataforma_Zybo}
+timestamp=[2026-06-17 15:22:25], mode=WORKBENCH_START, duration=0:00:10.626, duration_ms=10626, data={}
+timestamp=[2026-06-17 15:22:26], mode=WORKBENCH_UI_INIT, duration=0:00:00.885, duration_ms=885, data={editors_count=8, platform_editors_count=6, projects_count=4, platform_projects_count=1, active_platform_editor=false, projects=App_Final,App_Final_system,Plataforma_Zybo,RemoteSystemsTempFiles}
+timestamp=[2026-06-17 15:23:08], mode=PLATFORM_GENERATION, duration=0:00:01.730, duration_ms=1730, data={name=Plataforma_Zybo}
+timestamp=[2026-06-17 15:43:11], mode=PLATFORM_GENERATION, duration=0:00:01.657, duration_ms=1657, data={name=Plataforma_Zybo}
+timestamp=[2026-06-17 17:21:14], mode=WORKBENCH_START, duration=0:00:15.700, duration_ms=15700, data={}
+timestamp=[2026-06-17 17:21:15], mode=WORKBENCH_UI_INIT, duration=0:00:01.277, duration_ms=1277, data={editors_count=8, platform_editors_count=6, projects_count=4, platform_projects_count=1, active_platform_editor=false, projects=App_Final,App_Final_system,Plataforma_Zybo,RemoteSystemsTempFiles}
+timestamp=[2026-06-17 17:23:20], mode=WORKBENCH_START, duration=0:00:09.094, duration_ms=9094, data={}
+timestamp=[2026-06-17 17:23:21], mode=WORKBENCH_UI_INIT, duration=0:00:00.906, duration_ms=906, data={editors_count=8, platform_editors_count=6, projects_count=4, platform_projects_count=1, active_platform_editor=false, projects=App_Final,App_Final_system,Plataforma_Zybo,RemoteSystemsTempFiles}
+timestamp=[2026-06-17 17:56:05], mode=WORKBENCH_START, duration=0:00:09.968, duration_ms=9968, data={}
+timestamp=[2026-06-17 17:56:06], mode=WORKBENCH_UI_INIT, duration=0:00:01.062, duration_ms=1062, data={editors_count=8, platform_editors_count=6, projects_count=4, platform_projects_count=1, active_platform_editor=false, projects=App_Final,App_Final_system,Plataforma_Zybo,RemoteSystemsTempFiles}
+timestamp=[2026-06-17 17:56:46], mode=PLATFORM_GENERATION, duration=0:00:30.195, duration_ms=30195, data={name=Plataforma_Zybo}

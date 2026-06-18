@@ -1,0 +1,25 @@
+0.6
+2019.2
+Nov  6 2019
+21:57:16
+D:/design_dsc_3/project_1/project_1.sim/sim_1/behav/xsim/glbl.v,1573089660,verilog,,,,glbl,,axi_vip_v1_1_6;processing_system7_vip_v1_0_8;xilinx_vip,,,,,,
+D:/design_dsc_3/project_1/project_1.srcs/sim_1/new/tb_ADC_Controller.vhd,1775820815,vhdl,,,,tb_adc_controller,,,,,,,,
+D:/design_dsc_3/project_1/project_1.srcs/sim_1/new/tb_DAC_Controller.vhd,1775831237,vhdl,,,,tb_dac_controller,,,,,,,,
+D:/design_dsc_3/project_1/project_1.srcs/sim_1/new/tb_DSP.vhd,1765631757,vhdl,,,,tb_dsp,,,,,,,,
+D:/design_dsc_3/project_1/project_1.srcs/sim_1/new/tb_FSM.vhd,1775827173,vhdl,,,,tb_fsm,,,,,,,,
+D:/design_dsc_3/project_1/project_1.srcs/sim_1/new/tb_FSM_DAC.vhd,1775837917,vhdl,,,,tb_fsm_dac,,,,,,,,
+D:/design_dsc_3/project_1/project_1.srcs/sim_1/new/tb_System.vhd,1765627541,vhdl,,,,tb_system,,,,,,,,
+D:/design_dsc_3/project_1/project_1.srcs/sim_1/new/tb_TOP_DAC_System.vhd,1776178534,vhdl,,,,tb_top_dac_system,,,,,,,,
+D:/design_dsc_3/project_1/project_1.srcs/sources_1/new/ADC_Controller.vhd,1775664414,vhdl,D:/design_dsc_3/project_1/project_1.srcs/sim_1/new/tb_ADC_Controller.vhd,,,adc_controller,,,,,,,,
+D:/design_dsc_3/project_1/project_1.srcs/sources_1/new/AddrCtrl.vhd,1776076056,vhdl,D:/design_dsc_3/project_1/project_1.srcs/sources_1/new/TOP_DAC_System.vhd,,,addrctrl,,,,,,,,
+D:/design_dsc_3/project_1/project_1.srcs/sources_1/new/DAC_Controller.vhd,1775838936,vhdl,D:/design_dsc_3/project_1/project_1.srcs/sources_1/new/TOP_DAC_System.vhd,,,dac_controller,,,,,,,,
+D:/design_dsc_3/project_1/project_1.srcs/sources_1/new/DAC_FSM.vhd,1775838454,vhdl,D:/design_dsc_3/project_1/project_1.srcs/sources_1/new/DAC_Controller.vhd,,,dac_fsm,,,,,,,,
+D:/design_dsc_3/project_1/project_1.srcs/sources_1/new/DAC_ShiftRegister.vhd,1775837529,vhdl,D:/design_dsc_3/project_1/project_1.srcs/sources_1/new/DAC_Controller.vhd,,,dac_shiftregister,,,,,,,,
+D:/design_dsc_3/project_1/project_1.srcs/sources_1/new/DSP_Module.vhd,1765631719,vhdl,,,,dsp_module,,,,,,,,
+D:/design_dsc_3/project_1/project_1.srcs/sources_1/new/FSM.vhd,1775827155,vhdl,D:/design_dsc_3/project_1/project_1.srcs/sim_1/new/tb_FSM.vhd,,,fsm,,,,,,,,
+D:/design_dsc_3/project_1/project_1.srcs/sources_1/new/MovingAverage.vhd,1765911661,vhdl,,,,movingaverage,,,,,,,,
+D:/design_dsc_3/project_1/project_1.srcs/sources_1/new/Prescaler.vhd,1775664876,vhdl,,,,prescaler,,,,,,,,
+D:/design_dsc_3/project_1/project_1.srcs/sources_1/new/RAM_DualPort.vhd,1776153939,vhdl,D:/design_dsc_3/project_1/project_1.srcs/sources_1/new/TOP_DAC_System.vhd,,,ram_dualport,,,,,,,,
+D:/design_dsc_3/project_1/project_1.srcs/sources_1/new/ShiftRegister.vhd,1775820790,vhdl,,,,shiftregister,,,,,,,,
+D:/design_dsc_3/project_1/project_1.srcs/sources_1/new/TOP_DAC_System.vhd,1776153914,vhdl,D:/design_dsc_3/project_1/project_1.srcs/sim_1/new/tb_TOP_DAC_System.vhd,,,top_dac_system,,,,,,,,
+D:/design_dsc_3/project_1/project_1.srcs/sources_1/new/contador.vhd,1765898926,vhdl,,,,contador,,,,,,,,

@@ -1,0 +1,7 @@
+# compile vhdl design source files
+vhdl xil_defaultlib  \
+"../../../../project_1.srcs/sources_1/new/DAC_FSM.vhd" \
+"../../../../project_1.srcs/sim_1/new/tb_FSM_DAC.vhd" \
+
+# Do not sort compile order
+nosort

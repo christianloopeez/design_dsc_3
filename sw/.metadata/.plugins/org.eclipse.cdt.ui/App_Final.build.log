@@ -1,0 +1,62 @@
+17:56:46 **** Build of configuration Debug for project App_Final ****
+make all 
+make --no-print-directory pre-build
+a9-linaro-pre-build-step
+' '
+make --no-print-directory main-build
+'Building file: ../src/helloworld.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/helloworld.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -ID:/design_dsc_3/sw/Plataforma_Zybo/export/Plataforma_Zybo/sw/Plataforma_Zybo/standalone_domain/bspinclude/include -MMD -MP -MF"src/helloworld.d" -MT"src/helloworld.o" -o "src/helloworld.o" "../src/helloworld.c"
+In file included from ../src/helloworld.c:8:
+D:/design_dsc_3/sw/Plataforma_Zybo/export/Plataforma_Zybo/sw/Plataforma_Zybo/standalone_domain/bspinclude/include/xtime_l.h:85:9: note: #pragma message: For the sleep routines, Global timer is being used
+ #pragma message ("For the sleep routines, Global timer is being used")
+         ^~~~~~~
+../src/helloworld.c: In function 'cargar_diente_sierra':
+../src/helloworld.c:47:9: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+         if(val < 0) val = 0; if(val > 4095) val = 4095;
+         ^~
+../src/helloworld.c:47:30: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+         if(val < 0) val = 0; if(val > 4095) val = 4095;
+                              ^~
+../src/helloworld.c: In function 'cargar_cuadrada':
+../src/helloworld.c:64:9: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+         if(val < 0) val = 0; if(val > 4095) val = 4095;
+         ^~
+../src/helloworld.c:64:30: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+         if(val < 0) val = 0; if(val > 4095) val = 4095;
+                              ^~
+../src/helloworld.c: In function 'cargar_senoidal':
+../src/helloworld.c:80:9: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+         if(val < 0) val = 0; if(val > 4095) val = 4095;
+         ^~
+../src/helloworld.c:80:30: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+         if(val < 0) val = 0; if(val > 4095) val = 4095;
+                              ^~
+../src/helloworld.c: In function 'cargar_triangular':
+../src/helloworld.c:97:9: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+         if(val < 0) val = 0; if(val > 4095) val = 4095;
+         ^~
+../src/helloworld.c:97:30: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+         if(val < 0) val = 0; if(val > 4095) val = 4095;
+                              ^~
+'Finished building: ../src/helloworld.c'
+' '
+'Building file: ../src/platform.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/platform.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -ID:/design_dsc_3/sw/Plataforma_Zybo/export/Plataforma_Zybo/sw/Plataforma_Zybo/standalone_domain/bspinclude/include -MMD -MP -MF"src/platform.d" -MT"src/platform.o" -o "src/platform.o" "../src/platform.c"
+'Finished building: ../src/platform.c'
+' '
+'Building target: App_Final.elf'
+'Invoking: ARM v7 gcc linker'
+arm-none-eabi-gcc -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -Wl,-build-id=none -specs=Xilinx.spec -Wl,-T -Wl,../src/lscript.ld -LD:/design_dsc_3/sw/Plataforma_Zybo/export/Plataforma_Zybo/sw/Plataforma_Zybo/standalone_domain/bsplib/lib -o "App_Final.elf"  ./src/helloworld.o ./src/platform.o   -lm -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+'Finished building target: App_Final.elf'
+' '
+'Invoking: ARM v7 Print Size'
+arm-none-eabi-size App_Final.elf  |tee "App_Final.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+ 107492	   2584	  29328	 139404	  2208c	App_Final.elf
+'Finished building: App_Final.elf.size'
+' '
+
+17:56:48 Build Finished (took 1s.677ms)
+

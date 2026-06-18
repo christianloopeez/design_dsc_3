@@ -1,0 +1,1 @@
+-wto "969af66712294c1c8b56faa251b6bd6f" --incr --debug "typical" --relax --mt "2" -L "xil_defaultlib" -L "xilinx_vip" -L "secureip" -L "xpm" --snapshot "tb_FSM_DAC_behav" "xil_defaultlib.tb_FSM_DAC" -log "elaborate.log" 
